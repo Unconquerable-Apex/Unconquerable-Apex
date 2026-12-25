@@ -1,15 +1,15 @@
 <div align="center">
 
-  <img src="banner.svg" width="600" alt="Unconquerable" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+    <img src="banner-dark.svg" width="600" alt="Unconquerable" />
+  </picture>
 
-  <br />
+  <br /><br />
 
-  <pre>
-  <code>𝒜𝓁𝑜𝓃𝑒 𝒶𝓉 𝓉𝒽𝑒 𝓉𝑜𝓅.</code>
-  </pre>
+  <p><em>𝒜𝓁𝑜𝓃𝑒 𝒶𝓉 𝓉𝒽𝑒 𝓉𝑜𝓅.</em></p>
 
-  <hr width="20%" />
-
-  <sub><code>— — —</code></sub>
+  <hr width="300" />
 
 </div>
