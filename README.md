@@ -1,9 +1,15 @@
 <div align="center">
 
-### ⚔️ 𝕌𝕟𝕔𝕠𝕟𝕢𝕦𝕖𝕣𝕒𝕓𝕝𝕖
+  <img src="banner.svg" width="600" alt="Unconquerable" />
 
-**💪 𝐍𝐨 𝐏𝐚𝐢𝐧 𝐍𝐨 𝐆𝐚𝐢𝐧**
+  <br />
 
-**🛡️ Never skip. Never fall.**
+  <pre>
+  <code>𝒜𝓁𝑜𝓃𝑒 𝒶𝓉 𝓉𝒽𝑒 𝓉𝑜𝓅.</code>
+  </pre>
+
+  <hr width="20%" />
+
+  <sub><code>— — —</code></sub>
 
 </div>
